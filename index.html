@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Behind the Promise | A Student Human Rights Campaign</title><meta name="theme-color" content="#173e5c"><meta property="og:title" content="Behind the Promise | Human Rights Campaign"><meta property="og:description" content="A student campaign about Sold, human trafficking, and safe ways to help."><meta name="description" content="A student human rights campaign about Sold, child trafficking, causes, survivors, and safe ways to help."></head><body style="margin:0;background:#fff"><style>
+/* Behind the Promise | Student-made public awareness website */
+.btp-site, .btp-site * {box-sizing:border-box}
+.btp-site{font-family:Arial,Helvetica,sans-serif;color:#26313b;background:#fff;font-size:16px;line-height:1.57;max-width:1040px;margin:auto}
+.btp-site a{color:#23558a;text-underline-offset:2px}
+.btp-site .small{font-size:13px;color:#586675}
+.btp-site .eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:bold}
+.btp-site .nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:17px 26px;border-bottom:1px solid #dce2e8;background:#fff}
+.btp-site .brand{font-weight:700;font-size:14px;letter-spacing:.03em;color:#173453}
+.btp-site .navlinks{display:flex;flex-wrap:wrap;gap:12px;font-size:13px}
+.btp-site .navlinks a{color:#3b4651;text-decoration:none}
+.btp-site header{padding:58px 45px 48px;background:#f1f5f8;border-bottom:4px solid #274e70}
+.btp-site h1{font-size:clamp(36px,5.5vw,62px);line-height:1.09;letter-spacing:-.035em;margin:14px 0 16px;color:#163955}
+.btp-site .lead{font-size:20px;line-height:1.45;max-width:770px;margin:0 0 25px}
+.btp-site .headerrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.btp-site .button{display:inline-block;background:#244c70;border:2px solid #244c70;color:#fff!important;text-decoration:none;padding:11px 17px;border-radius:5px;font-size:14px;font-weight:700;cursor:pointer}
+.btp-site .button.alt{background:transparent;color:#244c70!important}
+.btp-site section{padding:43px 46px;border-bottom:1px solid #e5e9ef}
+.btp-site h2{font-size:27px;letter-spacing:-.02em;line-height:1.2;color:#173e5c;margin:0 0 14px}
+.btp-site h3{font-size:18px;line-height:1.25;color:#173e5c;margin:0 0 8px}
+.btp-site p{margin:0 0 15px}
+.btp-site .intro{font-size:17px;max-width:850px}
+.btp-site .note{background:#f1f5f8;border-left:4px solid #557a98;padding:15px 17px;margin-top:19px}
+.btp-site .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:21px}
+.btp-site .card{border:1px solid #d8e0e7;border-radius:7px;padding:21px;background:#fff}
+.btp-site .card p:last-child{margin-bottom:0}
+.btp-site .stat{background:#173e5c;color:#fff;padding:22px 24px;border-radius:7px;margin:22px 0 8px;display:flex;gap:23px;align-items:center}
+.btp-site .stat strong{font-size:49px;letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.btp-site .stat div{font-size:15px;min-width:0}.btp-site .stat div strong{white-space:normal}
+.btp-site .quote{border-left:4px solid #173e5c;background:#f3f6fa;padding:23px 24px;margin:19px 0}
+.btp-site blockquote{font-size:23px;line-height:1.4;font-weight:700;margin:0 0 10px;color:#183b59}
+.btp-site .steps{display:grid;grid-template-columns:1fr 32px 1fr 32px 1fr;align-items:center;gap:9px;margin:22px 0}
+.btp-site .step{padding:18px 14px;border-radius:6px;background:#eef3f7;min-height:112px;text-align:center}
+.btp-site .step strong{display:block;color:#163e5c;font-size:17px}
+.btp-site .arrow{text-align:center;font-weight:700;color:#597a94;font-size:22px}
+.btp-site .timeline{border-left:3px solid #b7c9d9;margin:19px 0 0 6px;padding-left:22px}
+.btp-site .timeline p{margin:0 0 17px;position:relative}
+.btp-site .timeline p:before{content:'';position:absolute;left:-30px;top:6px;width:12px;height:12px;border-radius:50%;background:#476f90}
+.btp-site .split{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+.btp-site .call{background:#eef3f7;border-radius:7px;padding:22px}
+.btp-site .call ul{padding-left:19px;margin:8px 0 0}
+.btp-site .call li{margin-bottom:11px}
+.btp-site .quiz{background:#f3f6f9;border:1px solid #d7e0e8;padding:24px;border-radius:7px}
+.btp-site .question{margin:16px 0 23px;padding-bottom:18px;border-bottom:1px solid #dce4eb}
+.btp-site .question:last-of-type{border-bottom:none}
+.btp-site .question strong{display:block;margin-bottom:7px}
+.btp-site label{display:block;padding:4px 0;font-size:15px}
+.btp-site input[type=radio]{margin:0 8px 0 0;accent-color:#244c70}
+.btp-site .result{display:none;margin-top:14px;border-left:4px solid #416c8e;padding:14px 17px;background:#fff}
+.btp-site .sources{padding-left:23px;font-size:14px}
+.btp-site .sources li{margin-bottom:10px;word-break:break-word}
+.btp-site .footer{padding:24px 46px;background:#193951;color:#ecf3fa;font-size:13px}
+.btp-site .footer a{color:#fff}
+.btp-site .tag{display:inline-block;border:1px solid #9eb5c6;padding:4px 9px;border-radius:4px;font-size:12px;color:#284960;margin-bottom:12px}
+@media(max-width:700px){.btp-site .nav{padding:13px 18px}.btp-site header{padding:38px 20px}.btp-site section{padding:33px 20px}.btp-site .grid,.btp-site .split{grid-template-columns:1fr}.btp-site .lead{font-size:18px}.btp-site .stat{display:block}.btp-site .stat strong{display:block;margin-bottom:8px}.btp-site .steps{grid-template-columns:1fr;gap:5px}.btp-site .step{min-height:0}.btp-site .arrow{transform:rotate(90deg)}.btp-site .footer{padding:20px}}
+</style>
+<div class="btp-site" id="btp-top">
+  <div class="nav"><div class="brand">BEHIND THE PROMISE <span style="color:#7894a9">| STUDENT PROJECT</span></div>
+    <div class="navlinks"><a href="#btp-book">The book</a><a href="#btp-causes">Why it happens</a><a href="#btp-rights">Human rights</a><a href="#btp-action">Take action</a><a href="#btp-sources">Sources</a></div></div>
+  <header>
+    <div class="eyebrow" style="color:#335a78">Human rights campaign / Pathway 2</div>
+    <h1>Behind the Promise</h1>
+    <p class="lead"><strong>A job offer can sound like hope.</strong> For someone being trafficked, it can turn into control. This project connects <em>Sold</em> by Patricia McCormick with the real problem of human trafficking.</p>
+    <div class="headerrow"><a class="button" href="#btp-book">Read the story</a><a class="button alt" href="#btp-action">How students can help</a></div>
+    <p class="small" style="margin:18px 0 0">A student-made awareness campaign using research from UNICEF and the United Nations. Not an official UNICEF website.</p>
+  </header>
+  <section id="btp-issue">
+    <div class="tag">01 / THE ISSUE</div>
+    <h2>What is human trafficking?</h2>
+    <p class="intro">Human trafficking is the exploitation of people for forced labor or commercial sex. Traffickers may use lies, threats, debt, or abuse to control someone. <strong>It does not always involve kidnapping or crossing a border.</strong> Children and adults can both be affected. <a href="#btp-sources">[1][2]</a></p>
+    <div class="stat"><strong>+31%</strong><div><strong style="font-size:18px;letter-spacing:normal;display:block;margin-bottom:5px">More child victims were detected globally in 2022 than in 2019.</strong>This is a change in <em>detected cases</em>, not a count of all victims. Source: UNODC's 2024 report. <a href="#btp-sources" style="color:#fff">[3]</a></div></div>
+    <p class="small">Why it matters: behind each case is a person who needs protection, not blame.</p>
+  </section>
+  <section id="btp-book">
+    <div class="tag">02 / THE BOOK</div>
+    <h2>What <em>Sold</em> shows us</h2>
+    <p>In the novel, Lakshmi lives in a poor village in Nepal. She hopes a job will help her family. Instead, she is taken to India, sold into a brothel, and trapped by a debt she cannot repay. Her story shows how a false promise becomes exploitation. <a href="#btp-sources">[4]</a></p>
+    <div class="grid">
+      <div class="card"><h3>What Lakshmi hoped for</h3><p>Work, money for her family, and a better future.</p></div>
+      <div class="card"><h3>What happened</h3><p>Adults deceived and controlled her, taking away her choices and safety.</p></div>
+    </div>
+    <div class="note"><strong>The empathy connection:</strong> Before she was trafficked, Lakshmi was a kid who wanted to help her family. Survivors deserve to be heard and supported, not blamed for trusting someone.</div>
+  </section>
+  <section id="btp-causes">
+    <div class="tag">03 / CAUSES + CONSEQUENCES</div>
+    <h2>Why does it happen?</h2>
+    <p>Trafficking is not caused by one thing. Several problems can overlap and make people more vulnerable. The trafficker is responsible for the abuse. <a href="#btp-sources">[1][2]</a></p>
+    <div class="grid">
+      <div class="card"><h3>Geographic</h3><p>In isolated rural areas, safe jobs and services may be harder to reach.</p></div>
+      <div class="card"><h3>Social</h3><p>Gender inequality and discrimination can leave girls with less power to make choices.</p></div>
+      <div class="card"><h3>Economic</h3><p>Poverty, lost income, and debts can make false job offers seem like the only option.</p></div>
+      <div class="card"><h3>Political</h3><p>Weak enforcement, dishonest recruiters, and gaps in survivor protection help traffickers avoid consequences.</p></div>
+    </div>
+    <div class="note"><strong>Consequences:</strong> abuse, fear, loss of freedom, missed education, family separation, and lasting trauma. More education and laws alone are not enough without safe services for survivors.</div>
+  </section>
+  <section id="btp-migration">
+    <div class="tag">04 / GEOGRAPHY + MIGRATION</div>
+    <h2>How migration connects to trafficking</h2>
+    <p>Lakshmi's journey shows movement from a rural village in Nepal into a city in India. She hopes to find work, but is deceived into exploitation. In the real world, traffickers also use fake employment promises to target Nepali migrants. <a href="#btp-sources">[2][4]</a></p>
+    <div class="steps"><div class="step"><strong>Rural Nepal</strong>Few safe opportunities and pressure to earn money.</div><div class="arrow">&#8594;</div><div class="step"><strong>Promise of work</strong>A recruiter offers a better future.</div><div class="arrow">&#8594;</div><div class="step"><strong>India</strong>She is deceived, sold, and controlled.</div></div>
+    <p class="small"><strong>Important difference:</strong> Lakshmi wanted employment; she did not choose exploitation. Not all migration is trafficking. Trafficking can happen without anyone crossing a national border. <a href="#btp-sources">[1]</a></p>
+    <h3 style="margin-top:25px">A short history</h3>
+    <div class="timeline"><p><strong>1948:</strong> The Universal Declaration of Human Rights says slavery is prohibited. <a href="#btp-sources">[5]</a></p><p><strong>2007:</strong> Nepal passes a human trafficking control law. <a href="#btp-sources">[2]</a></p><p><strong>2026:</strong> The U.S. State Department report still describes false recruitment and gaps in victim protection in Nepal. <a href="#btp-sources">[2]</a></p></div>
+  </section>
+  <section id="btp-rights">
+    <div class="tag">05 / THE UDHR</div>
+    <h2>Human trafficking violates basic rights</h2>
+    <div class="quote"><blockquote>"No one shall be held in slavery or servitude."</blockquote><strong>Universal Declaration of Human Rights, Article 4</strong> <a href="#btp-sources">[5]</a></div>
+    <p>Article 4 connects directly to <em>Sold</em> because Lakshmi cannot leave freely. Articles 3 and 5 also protect people's safety and freedom from cruel treatment. These rights apply to everyone, no matter where they live. <a href="#btp-sources">[5]</a></p>
+  </section>
+  <section id="btp-perspectives">
+    <div class="tag">06 / DIFFERENT PERSPECTIVES</div>
+    <h2>Different people, different needs</h2>
+    <p>To understand this issue, we need voices beyond Lakshmi's story. Her experience is fictional, but the needs below come from real-world child protection and trafficking research. <a href="#btp-sources">[1][2]</a></p>
+    <div class="grid">
+      <div class="card"><h3>Survivors</h3><p>Need to be safe, believed, and given choices, medical care, and counseling.</p></div>
+      <div class="card"><h3>Families</h3><p>May need stable income, schooling, and accurate information about jobs.</p></div>
+      <div class="card"><h3>Rescue workers</h3><p>Need shelters, training, and resources to support people without causing more harm.</p></div>
+      <div class="card"><h3>Governments</h3><p>Must investigate traffickers, enforce laws, and protect victims from being punished.</p></div>
+    </div>
+    <p class="small" style="margin-top:15px">A family struggling financially may see a job offer as hope; a survivor may see its danger only after the deception is exposed. Listening to both perspectives helps explain why prevention must address poverty and protection together.</p>
+  </section>
+  <section id="btp-action">
+    <div class="tag">07 / OUR SOLUTION</div>
+    <h2>What can students do?</h2>
+    <p class="intro"><strong>Our campaign goal:</strong> help high school students understand that trafficking can involve fake job promises and control, not just kidnapping. We want to replace myths with facts and help students know where to turn.</p>
+    <div class="split"><div class="call"><h3>Three practical actions</h3><ul><li><strong>Learn:</strong> Read a reliable resource like <a href="https://www.unicefusa.org/what-unicef-does/childrens-protection/child-trafficking" target="_blank" rel="noopener">UNICEF's child trafficking page</a>.</li><li><strong>Share:</strong> Tell a friend one thing you learned about false promises or coercion.</li><li><strong>Get help safely:</strong> Talk to a trusted adult if you're concerned; never try to confront a suspected trafficker yourself.</li></ul></div><div class="call"><h3>Help in the United States</h3><p><strong>National Human Trafficking Hotline</strong><br><a href="tel:18883737888">1-888-373-7888</a><br>Text <strong>233733</strong><br><a href="https://humantraffickinghotline.org/en/get-help" target="_blank" rel="noopener">Get help or report a concern</a></p><p class="small">If someone is in immediate danger, call 911. <a href="#btp-sources">[6]</a></p></div></div>
+    <div class="note"><strong>What already helps:</strong> survivor shelters, better job recruitment rules, education, trained social workers, and enforcement. <strong>Limit:</strong> this website can raise awareness but it cannot replace these services. <a href="#btp-sources">[1][2]</a></div>
+  </section>
+  <section id="btp-check">
+    <div class="tag">08 / QUICK LEARNING CHECK</div>
+    <h2>Did the message get across?</h2>
+    <p>Try this short check after reading. It is anonymous and stays on this page; answers are not saved or sent anywhere.</p>
+    <div class="quiz" id="btp-quiz">
+      <div class="question" data-answer="b"><strong>1. Which can be a trafficking warning sign?</strong><label><input type="radio" name="btp-q1" value="a"> A person travels to a new city.</label><label><input type="radio" name="btp-q1" value="b"> Someone promises a job, then uses threats or debt to control them.</label><label><input type="radio" name="btp-q1" value="c"> A student gets a summer job.</label></div>
+      <div class="question" data-answer="a"><strong>2. Must trafficking cross a country's border?</strong><label><input type="radio" name="btp-q2" value="a"> No. Exploitation can happen in the same community.</label><label><input type="radio" name="btp-q2" value="b"> Yes. It always crosses a border.</label></div>
+      <div class="question" data-answer="c"><strong>3. What is a safer response to a concern?</strong><label><input type="radio" name="btp-q3" value="a"> Confront the person you suspect.</label><label><input type="radio" name="btp-q3" value="b"> Share unverified rumors online.</label><label><input type="radio" name="btp-q3" value="c"> Speak to a trusted adult or appropriate hotline.</label></div>
+      <button type="button" id="btp-submit" class="button">Check answers</button>
+      <div class="result" aria-live="polite"></div>
+    </div>
+    <p class="small" style="margin-top:12px"><strong>How to measure success:</strong> Show this site to 20 classmates; aim for 75% to name two risk factors and one safe action. Ask at least two classmates what was clear or confusing, then make one real revision. <em>Those numbers are goals, not completed results.</em></p>
+  </section>
+  <section id="btp-sources">
+    <div class="tag">09 / SOURCES</div>
+    <h2>Where this information came from</h2>
+    <p>These are sources beyond the novel, so the campaign includes real-world evidence and different viewpoints.</p>
+    <ol class="sources">
+      <li><strong>UNICEF USA.</strong> <a href="https://www.unicefusa.org/what-unicef-does/childrens-protection/child-trafficking" target="_blank" rel="noopener">"Child Trafficking."</a> Explains vulnerability, false promises, and child protection.</li>
+      <li><strong>U.S. Department of State.</strong> <a href="https://www.ecoi.net/en/document/2146925.html" target="_blank" rel="noopener">"2026 Trafficking in Persons Report: Nepal."</a> Describes recruitment, migration risks, laws, and gaps in protection.</li>
+      <li><strong>United Nations Office on Drugs and Crime (UNODC).</strong> <a href="https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2025/07/2024-UNODC-Global-Report-on-Trafficking-in-Persons.pdf" target="_blank" rel="noopener">Global Report on Trafficking in Persons 2024.</a> Global detected-case comparison, 2019 vs. 2022.</li>
+      <li><strong>Patricia McCormick.</strong> <em>Sold.</em> Hyperion Books for Children, 2006. Novel and Lakshmi's experiences; no page-specific quote is claimed.</li>
+      <li><strong>United Nations.</strong> <a href="https://www.un.org/en/about-us/universal-declaration-of-human-rights" target="_blank" rel="noopener">Universal Declaration of Human Rights</a>, Articles 3, 4, and 5 (1948).</li>
+      <li><strong>National Human Trafficking Hotline.</strong> <a href="https://humantraffickinghotline.org/en/get-help" target="_blank" rel="noopener">"Get Help."</a> Confidential support and emergency guidance for the U.S.</li>
+    </ol>
+  </section>
+  <div class="footer"><strong>Behind the Promise</strong> &mdash; A student awareness project about <em>Sold</em>. Focus on facts, dignity, and safe action. <a href="#btp-top">Back to top</a>.</div>
+</div>
+
+<script>
+(function(){
+  var btn=document.getElementById('btp-submit');
+  if(!btn) return;
+  btn.addEventListener('click',function(){
+    var panel=document.getElementById('btp-quiz');
+    var questions=panel.querySelectorAll('.question');
+    var score=0;
+    var result=panel.querySelector('.result');
+    for(var i=0;i<questions.length;i++){
+      var chosen=questions[i].querySelector('input:checked');
+      if(!chosen){result.style.display='block';result.textContent='Please answer all three questions first.';return;}
+      if(chosen.value===questions[i].getAttribute('data-answer'))score++;
+    }
+    result.style.display='block';
+    result.textContent=score+'/3 correct. '+(score===3?'Great! You understood the main points.':'Review the sections above and try again.');
+  });
+})();
+</script>
+</body></html>
